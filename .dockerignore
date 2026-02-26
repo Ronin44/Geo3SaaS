@@ -1,47 +1,45 @@
-# See https://docs.docker.com/engine/reference/builder/#dockerignore-file for more about ignoring files.
+# Docker files
+.dockerignore
+Dockerfile
+docker-compose.yml
 
-# Ignore git directory.
-/.git/
-/.gitignore
+# Git
+.git
+.gitignore
 
-# Ignore bundler config.
-/.bundle
+# Logs
+log/*
+tmp/*
 
-# Ignore all environment files.
-/.env*
+# Dependencies
+node_modules/
+vendor/bundle/
 
-# Ignore all default key files.
-/config/master.key
-/config/credentials/*.key
+# Assets
+public/assets/
+public/packs/
 
-# Ignore all logfiles and tempfiles.
-/log/*
-/tmp/*
-!/log/.keep
-!/tmp/.keep
+# Storage
+storage/*
 
-# Ignore pidfiles, but keep the directory.
-/tmp/pids/*
-!/tmp/pids/.keep
+# Environment
+.env*
+!.env.example
 
-# Ignore storage (uploaded files in development and any SQLite databases).
-/storage/*
-!/storage/.keep
-/tmp/storage/*
-!/tmp/storage/.keep
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
 
-# Ignore assets.
-/node_modules/
-/app/assets/builds/*
-!/app/assets/builds/.keep
-/public/assets
+# OS
+.DS_Store
+Thumbs.db
 
-# Ignore CI service files.
-/.github
+# Test
+coverage/
+spec/tmp/
 
-# Ignore development files
-/.devcontainer
-
-# Ignore Docker-related files
-/.dockerignore
-/Dockerfile*
+# Credentials
+config/credentials/*.key
+config/master.key
